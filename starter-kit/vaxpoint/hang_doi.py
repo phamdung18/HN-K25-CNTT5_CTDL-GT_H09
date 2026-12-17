@@ -29,57 +29,31 @@ class LinkedQueue:
 
     def to_list(self):
         """Có sẵn. Trả về list các giá trị từ đầu đến cuối hàng (dùng khi chạy thử)."""
-        ket_qua =[]
-        current= self.head
+        ket_qua = []
+        current = self.head
         while current is not None:
             ket_qua.append(current.value)
-            current= current.next
+            current = current.next
         return ket_qua
 
     def enqueue(self, value):
         """Thêm value vào cuối hàng trong O(1)."""
-        node_moi= Node(value)
-        if self.tail is None:
-            self.head= node_moi
-            self.tail= node_moi
-        else:
-            self.tail.next = node_moi
-            self.tail = node_moi
-        self._size +=1
+        # HOAN_THIEN
+        pass
 
     def dequeue(self):
         """Lấy và trả về giá trị ở đầu hàng trong O(1). Hàng rỗng báo IndexError("hàng đợi rỗng")
         (gọi self.peek() hoặc chép dòng raise trong peek() đều được)."""
-        if self.head is None:
-            raise IndexError("hàng đợi rỗng")
-        value = self.head.value
-        self.head = self.head.next
-        self._size-= 1
-        if self.head is None:
-            self.tail = None
-        return value
+        # HOAN_THIEN
+        pass
 
     def size(self):
         """Trả về số phần tử trong hàng, O(1)."""
-        return self._size
+        # HOAN_THIEN
+        pass
 
     def roi_hang(self, value):
         """PHA 2 (Mục 4.6). Khách tiêm có mã tiêm chủng value rời hàng: bỏ node đầu tiên có giá trị value.
         Có thì trả True, không có thì trả False và hàng giữ nguyên."""
-        node_truoc = None
-        node_hien_tai = self.head
-        while node_hien_tai is not None:
-            if node_hien_tai.value== value:
-                if node_truoc is None:
-                    self.head= node_hien_tai.next
-                else:
-                    node_truoc.next= node_hien_tai.next
-                if node_hien_tai is self.tail:
-                    self.tail= node_truoc
-                self._size-= 1
-                if self.head is None:
-                    self.tail= None
-                return True
-            node_truoc= node_hien_tai
-            node_hien_tai= node_hien_tai.next
-        return False
+        # PHA_2
+        pass

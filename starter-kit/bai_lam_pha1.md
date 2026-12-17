@@ -1,42 +1,42 @@
 # BÀI LÀM PHA 1 – HACKATHON 01
 
 - **Mã đề:** 09
-- **Họ tên:** Phạm Việt Dũng
-- **Lớp:** CNTT5
+- **Họ tên:**
+- **Lớp:**
 - **Link repository:**
-- **Hệ điều hành (Windows/macOS):** Windows
+- **Hệ điều hành (Windows/macOS):**
 - **Phiên bản Python (gõ `python --version`):**
 
 ## 4.1. Phân tích độ phức tạp
 
 | Hàm | Độ phức tạp thời gian (xấu nhất) | Lý do (một câu) |
 |---|---|---|
-| tim_khach_tiem |O(n) |Có thể phải duyệt toàn bộ danh sách để tìm mã tiêm chủng |
-| loc_trung | O(n²) | Mỗi mã tiêm chủng được kiểm tra bằng phép tìm kiếm trong danh sách kết quả |
-| goi_het | O(n²) | pop(0) trên list phải dịch chuyển các phần tử còn lại sau mỗi lần lấy |
+| tim_khach_tiem | | |
+| loc_trung | | |
+| goi_het | | |
 
 ## 4.2. Hàng khách tiêm chờ tiêm
 
 > Chấm trực tiếp trên file vaxpoint/hang_doi.py. Đánh dấu `[x]` vào các mục đã làm để tự kiểm tra.
 
-- [x] enqueue
-- [x] dequeue (gồm trường hợp hàng rỗng và lấy phần tử cuối cùng)
-- [x] size
+- [ ] enqueue
+- [ ] dequeue (gồm trường hợp hàng rỗng và lấy phần tử cuối cùng)
+- [ ] size
 
 ## 4.3. Lịch tiêm có nút Hoàn tác
 
 > Chấm trực tiếp trên file vaxpoint/lich_tiem.py.
 
-- [x] huy_tiem
-- [x] hoan_tac
+- [ ] huy_tiem
+- [ ] hoan_tac
 
 ## 4.4. Nút Làm lại
 
 > Chấm trực tiếp trên file vaxpoint/lich_tiem.py.
 
-- [x] hoan_tac đẩy thao tác vào _lam_lai
-- [x] lam_lai
-- [x] dat_tiem, huy_tiem xoá hết các thao tác chờ làm lại
+- [ ] hoan_tac đẩy thao tác vào _lam_lai
+- [ ] lam_lai
+- [ ] dat_tiem, huy_tiem xoá hết các thao tác chờ làm lại
 
 ## 4.5. Đệ quy
 
